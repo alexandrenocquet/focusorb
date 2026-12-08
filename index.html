@@ -8,7 +8,7 @@
   </head>
   <body>
     <header>
-      <strong>FocusOrb</strong>
+      <a href="#"><strong>FocusOrb</strong></a>
       <nav aria-label="Main">
         <a href="#features">Fonctionnalités</a>
         <a href="#pricing">Tarifs</a>
@@ -112,7 +112,66 @@
           Inscrivez-vous en avant-première et testez FocusOrb avant tout le
           monde.
         </p>
-        <a href="#">Join the waitlist</a>
+
+        <form>
+          <fieldset>
+            <legend>Vos informations</legend>
+            <!--the five controls -->
+            <p>
+              <label for="name">Nom complet</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                required
+              />
+            </p>
+            <p>
+              <label for="email">Adresse e-mail professionnelle</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                required
+              />
+            </p>
+            <p>
+              <label for="role">Votre rôle</label>
+              <select id="role" name="role" required>
+                <option value="">-- Sélectionnez votre rôle --</option>
+                <option value="dirigeant">Dirigeant</option>
+                <option value="operateur">Opérateur</option>
+                <option value="ingenieur">Ingénieur</option>
+                <option value="concepteur">Concepteur</option>
+              </select>
+            </p>
+            <p>
+              <label for="message"
+                >Parlez-nous de votre équipe (facultatif)</label
+              >
+              <textarea id="message" name="message" rows="3"></textarea>
+            </p>
+            <p id="beta-description">
+              Les participants à la bêta s'engagent à faire un point chaque
+              semaine et à donner un retour honnête pendant les trois mois du
+              pilote.
+            </p>
+            <p>
+              <label>
+                <input
+                  type="checkbox"
+                  name="beta-description"
+                  aria-describedby="beta-description"
+                  required
+                />
+                Je comprends les obligations liées à la phase de test.</label
+              >
+            </p>
+          </fieldset>
+          <button type="submit">Réserver un siège de test</button>
+        </form>
       </section>
     </main>
 
@@ -121,7 +180,7 @@
         <a href="#features">Fonctionnalités</a>
         <a href="#pricing">Tarifs</a>
       </nav>
-      <p><small>&copy; 2026 FocusOrb</small></p>
+      <p><small>© 2026 FocusOrb.</small></p>
     </footer>
     <script src="script.js"></script>
   </body>
